@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#background {
+    height: 100vh;
+    background: linear-gradient(45deg, rgb(0, 217, 255), rgb(0, 109, 211));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#resultado {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 28px;
+    text-align: right;
+    border: none;
+    border-radius: 8px;
+    background-color: #111;
+    color: white;
+    outline: none;
+}
+
+
+#corpo {
+    background-color: rgba(0, 0, 0, 0.432);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+#resultado {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.calculadora {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    grid-auto-rows: 60px;
+    gap: 10px;
+}
+
+/* Botões padrões */
+.botao {
+    background-color: rgb(36, 36, 36);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: rgb(49, 49, 49);
+}
+
+/* Operadores */
+.operador {
+    background-color: rgb(255, 153, 0);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.operador:hover {
+    background-color: rgb(207, 124, 0);
+}
+
+/* Botões secundários */
+.secundario {
+    background-color: rgb(104, 104, 104);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.secundario:hover {
+    background-color: rgb(129, 129, 129);
+}
+
+/* Botão zero */
+.zero {
+    grid-column: span 2;
+    background-color: rgb(36, 36, 36);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Botão igual */
+.igual {
+    grid-row: span 2;
+    background-color: rgb(255, 153, 0);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.igual:hover {
+    background-color: rgb(207, 124, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* *{
+    margin: 0;
+    padding: 0;
+}
+#Background{
+    background-image: linear-gradient(45deg, rgb(0, 217, 255), rgb(0, 109, 211));
+    height: 100vh;
+    color: white;
+}
+#Corpo{
+    position: absolute;
+    background-color: black;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 15px;
+    padding: 15px;
+
+}
+.botao{
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+    background-color: rgb(36, 36, 36);
+    border-radius: 30px;
+    color: white;
+
+}
+.botao:hover{
+    background-color: rgb(49, 49, 49);
+}
+.botaoOperador{
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+    background-color: rgb(255, 153, 0);
+    border-radius: 30px;
+    color: white;    
+
+}
+.botaoOperador:hover{
+    background-color: rgb(207, 124, 0);
+}
+.botaoSecundario{
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    cursor: pointer;
+    background-color: rgb(104, 104, 104);
+    border-radius: 30px;
+    color: white;
+
+}
+.botaoSecundario:hover{
+    background-color: rgb(129, 129, 129);
+} */
